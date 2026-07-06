@@ -1,15 +1,14 @@
 {
   "name": "playwright-api-starter",
   "version": "1.0.0",
-  "main": "index.js",
   "type": "module",
   "scripts": {
     "test": "playwright test"
   },
   "keywords": [],
-  "author": "",
+  "author": "Arambhika Saini",
   "license": "ISC",
-  "description": "",
+  "description": "Playwright (JavaScript) test suite covering REST API and UI login automation",
   "devDependencies": {
     "@playwright/test": "^1.61.1",
     "@types/node": "^26.1.0"
