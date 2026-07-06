@@ -19,7 +19,6 @@ tests/
   users.api.spec.js   -> GET/POST/PUT /users: fetch, 404 on missing user, create, update, update-404
   login.ui.spec.js    -> Login form: valid login, invalid username, invalid password
 playwright.config.js  -> Separate projects for API tests vs. UI tests, each with their own base URL
-.github/workflows/    -> GitHub Actions CI pipeline, runs the suite on every push/PR
 ```
 
 ## Setup
